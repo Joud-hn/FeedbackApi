@@ -7,8 +7,12 @@
   </PropertyGroup>
 
   <ItemGroup>
-    <PackageReference Include="Oracle.ManagedDataAccess.Core" Version="23.26.401" />
     <PackageReference Include="Swashbuckle.AspNetCore" Version="7.2.0" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\FeedbackManagement.Core\FeedbackManagement.Core.csproj" />
+    <ProjectReference Include="..\FeedbackManagement.Infra\FeedbackManagement.Infra.csproj" />
   </ItemGroup>
 
 </Project>
